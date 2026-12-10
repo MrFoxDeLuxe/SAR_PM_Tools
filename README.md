@@ -43,7 +43,7 @@ A desktop utility built with C++ and Qt 5 to automate chat commands and streamli
 
 1. **Clone the repository** into any local folder:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/MrFoxDeLuxe/SAR_PM_Tools
    ```
 2. **Open the project as a folder in Visual Studio** (`File → Open → Folder...` and select the cloned `SAR_PM_Tools` directory). Wait a few seconds for CMake configuration to finish.
 3. **Configure `x64-Release` as a `Release` build:**
