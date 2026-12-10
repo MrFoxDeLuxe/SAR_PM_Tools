@@ -4,6 +4,8 @@
 
 A desktop utility built with C++ and Qt 5 to automate chat commands and streamline lobby management for **Super Animal Royale** private matches.
 
+<img width="747" height="662" alt="image" src="https://github.com/user-attachments/assets/21f48e2a-14f9-4831-834a-e19e7c07026a" />
+
 ---
 
 ## Features
