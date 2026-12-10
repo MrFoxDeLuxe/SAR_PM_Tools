@@ -43,7 +43,7 @@
 
 1. **Клонируйте репозиторий** в любую удобную папку:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/MrFoxDeLuxe/SAR_PM_Tools
    ```
 2. **Откройте проект как папку в Visual Studio** (`Файл → Открыть → Папка...` и выберите папку `SAR_PM_Tools`). Дождитесь завершения автоматической конфигурации CMake.
 3. **Настройте конфигурацию `x64-Release` с типом `Release`:**
