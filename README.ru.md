@@ -4,6 +4,8 @@
 
 Десктопная утилита на C++ и Qt 5 для автоматизации вывода команд во внутриигровой чат для удобной настройки приватных матчей в **Super Animal Royale**.
 
+<img width="747" height="662" alt="image" src="https://github.com/user-attachments/assets/21f48e2a-14f9-4831-834a-e19e7c07026a" />
+
 ---
 
 ## Возможности
